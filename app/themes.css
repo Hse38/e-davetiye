@@ -1,0 +1,60 @@
+/**
+ * Invitation theme layer.
+ * Applied only to invitation views via [data-theme="..."].
+ * Site UI (dashboard, editor chrome, home) never uses these.
+ */
+
+/* ─── Modern Elegance ──────────────────────────────────────────────────────── */
+[data-theme="modern-elegance"] {
+  --inv-bg: #FAF9F7;
+  --inv-primary: #2C2826;
+  --inv-secondary: #6B6560;
+  --inv-accent: #B8A99A;
+  --inv-overlay: rgba(0, 0, 0, 0.22);
+  --inv-duration: 0.5;
+  --inv-ease: 0.25, 0.46, 0.45, 0.94;
+}
+
+/* ─── Classic Romantic ─────────────────────────────────────────────────────── */
+[data-theme="classic-romantic"] {
+  --inv-bg: #F5F0EB;
+  --inv-primary: #3D2C2E;
+  --inv-secondary: #7A6B65;
+  --inv-accent: #C4A99E;
+  --inv-overlay: rgba(0, 0, 0, 0.18);
+  --inv-duration: 0.65;
+  --inv-ease: 0.4, 0, 0.2, 1;
+}
+
+/* ─── Nostalgic Paper ──────────────────────────────────────────────────────── */
+[data-theme="nostalgic-paper"] {
+  --inv-bg: #F2EDE6;
+  --inv-primary: #2A2522;
+  --inv-secondary: #6B5E54;
+  --inv-accent: #9C8B7A;
+  --inv-overlay: rgba(0, 0, 0, 0.2);
+  --inv-duration: 0.7;
+  --inv-ease: 0.4, 0, 0.2, 1;
+}
+
+/* ─── Minimal Modern ───────────────────────────────────────────────────────── */
+[data-theme="minimal-modern"] {
+  --inv-bg: #FAFAFA;
+  --inv-primary: #1A1A1A;
+  --inv-secondary: #737373;
+  --inv-accent: #7A8B7A;
+  --inv-overlay: rgba(0, 0, 0, 0.2);
+  --inv-duration: 0.4;
+  --inv-ease: 0.25, 0.46, 0.45, 0.94;
+}
+
+/* Fallback when theme is missing or invalid */
+[data-theme=""] {
+  --inv-bg: #FAF9F7;
+  --inv-primary: #2C2826;
+  --inv-secondary: #6B6560;
+  --inv-accent: #B8A99A;
+  --inv-overlay: rgba(0, 0, 0, 0.22);
+  --inv-duration: 0.5;
+  --inv-ease: 0.25, 0.46, 0.45, 0.94;
+}
